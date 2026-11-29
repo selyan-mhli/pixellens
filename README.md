@@ -69,7 +69,7 @@ Contributions bienvenues : ouvrez une issue ou une pull request.
 | React 19 | UI Side Panel + Popup |
 | TypeScript (strict) | Type safety partout |
 | Tailwind CSS v4 | Styling avec design tokens |
-| Vite + CRXJS | Build + HMR Chrome Extension |
+| Vite 8 + vite-plugin-web-extension | Build de l'extension |
 | Zustand v5 | State management |
 | Chroma.js | Color manipulation + clustering |
 | Phosphor Icons | Iconographie |
@@ -124,7 +124,7 @@ src/
 │   ├── scanner/    # PageScanner, ColorExtractor, TypographyExtractor, SpacingExtractor
 │   └── ui/         # FloatingToolbar, InspectorTooltip, ContentApp (Shadow DOM)
 └── sidepanel/      # Side Panel React app
-    ├── views/      # InspectorView, ScanView, DesignSystemView, ExportView, HistoryView
+    ├── views/      # Inspector, Scan, DesignSystem, Export, History, Markdown, Crawl, ContrastChecker, Settings
     └── components/ # ColorSwatch, ColorPalette, TypeSpecimen, SpacingScale, BoxModelViz...
 ```
 
@@ -162,6 +162,13 @@ npm run test           # Run une fois
 npm run test -- --watch  # Watch mode
 npm run test:coverage  # Avec rapport de couverture
 ```
+
+## 📚 Documentation
+
+- Produit : `PRODUCT.md` · Design : `DESIGN.md` · Architecture : `docs/ARCHITECTURE.md`
+- État courant : `docs/STATE.md` · Consignes agents : `AGENTS.md`
+- Chrome Web Store : `store-assets/README.md`, `docs/STORE_LISTING.md`
+- Pont MCP local : `mcp/README.md`
 
 ## 📄 License
 
